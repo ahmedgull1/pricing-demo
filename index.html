@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <title>Pricing</title>
+
+    <style>
+        .nav-link {
+            color: #343a40;
+        }
+
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+
+        .navbar-collapse {
+            flex-grow: 0;
+        }
+
+        .pricing-header {
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .custom-font {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif,
+                "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+            font-weight: 300;
+            font-style: normal;
+            font-size: 56px;
+            line-height: 67px;
+            color: rgb(33, 37, 41);
+        }
+
+        .custom-para {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif,
+                "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+            font-weight: 300;
+            font-style: normal;
+            font-size: 20px;
+            line-height: 30px;
+            color: rgb(33, 37, 41);
+        }
+
+        .container {
+            width: 960px;
+            max-width: 100%;
+            padding: 0px;
+        }
+
+        .card {
+            max-width: 289px;
+            width: 100%;
+            margin: 0px 15px;
+        }
+
+        .header {
+            background-color: rgba(0, 0, 0, .03);
+            padding: .75rem 1.25rem;
+        }
+
+        .header h4 {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif,
+                "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+            font-weight: 400;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 29px;
+            color: rgb(33, 37, 41);
+        }
+
+        .dollar {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif,
+                "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+            font-weight: 500;
+            font-style: normal;
+            font-size: 40px;
+            line-height: 48px;
+            color: rgb(33, 37, 41);
+        }
+
+        span {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif,
+                "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+            font-weight: 400;
+            font-style: normal;
+            font-size: 32px;
+            line-height: 38px;
+            color: rgb(108, 117, 125);
+            /* Grayish color */
+        }
+
+        .navbar-nav {
+            display: flex;
+            gap: 5px;
+        }
+
+        .btn:hover {
+            background-color: #0069D9;
+        }
+
+        ul li {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif,
+                "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+            font-weight: 400;
+            font-style: normal;
+            font-size: 16px;
+            line-height: 24px;
+        }
+
+        .footer-header {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif,
+                "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+            font-weight: 500;
+            font-style: normal;
+            font-size: 20px;
+            line-height: 24px;
+            color: rgb(33, 37, 41);
+        }
+
+        .quick-links {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif,
+                "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+            font-weight: 400;
+            font-style: normal;
+            font-size: 16px;
+            line-height: 24px;
+            color: rgb(108, 117, 125);
+        }
+
+        .quick-links:hover {
+            text-decoration: underline;
+        }
+
+        .list-unstyled a {
+            text-decoration: none;
+        }
+
+        .text-muted {
+            font-size: 13px;
+            line-height: 19px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif,
+                "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+            font-weight: 400;
+        }
+
+        .navbar-toggler-icon {
+            display: inline-block;
+            width: 25px;
+            height: 20px;
+        }
+
+        button.navbar-toggler {
+            width: 50px;
+            height: 37px;
+        }
+
+        .child2 {
+            display: flex;
+        }
+
+        .nav-ul {
+            display: flex;
+            align-items: center;
+            gap: 17px;
+
+
+        }
+
+
+
+        @media (min-width: 320px) and (max-width: 768px) {
+
+
+            .child1 {
+                width: 100%;
+                display: flex;
+                justify-content: center;
+            }
+
+            .child2 {
+                width: 100%;
+                display: flex;
+                justify-content: center;
+                flex-direction: column;
+
+            }
+
+            .nav-ul {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 15px;
+
+            }
+
+            .nav-item {
+                width: fit-content;
+            }
+
+            button {
+                width: fit-content;
+                margin: auto;
+            }
+
+            .nav-link {
+                color: #343a40;
+                font-size: 14px;
+            }
+
+            .custom-para {
+                font-size: 16px;
+                font-weight: 300;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-white border-bottom p-3 px-md-4 shadow-sm">
+
+
+        <div class="container-fluid d-flex lg-justify-content-between p-0">
+            <div class="child1">
+                <a class="navbar-brand" href="#">Company name</a>
+            </div>
+
+            <div class="child2 ">
+                <ul class="nav-ul me-3 mb-2 mb-lg-0 list-unstyled">
+                    <li class="nav-item">
+                        <a class="nav-link " aria-current="page" href="#">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link  " href="#">Enterprise</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link p-2 text-dark " href="#">Support</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link  " href="#">Pricing</a>
+                    </li>
+
+                </ul>
+                <button class="btn btn-outline-primary " type="button">Sign up</button>
+            </div>
+
+
+        </div>
+    </nav>
+
+    <div class="pricing-header px-3 py-4 pt-md-5 mt-3 ">
+        <h1 class="custom-font text-center">Pricing</h1>
+        <p class="text-center custom-para">Quickly build an effective pricing table for your potential customers with
+            this Bootstrap
+            example. It's built
+            with default Bootstrap components and utilities with little customization.</p>
+    </div>
+
+    <div class="container">
+
+        <div class="container d-flex flex-wrap mb-3 justify-content-center ">
+
+            <div class="card  mb-4 text-center rounded ">
+                <div class="header border-start border-top border-end  ">
+                    <h4 class="m-0">Free</h4>
+                </div>
+                <div class="p-3 border">
+                    <h1 class="dollar mb-3">$0 <span>/ mo</span></h1>
+                    <ul class="list-unstyled mt-3 mb-4">
+                        <li class="">10 users included
+                        </li>
+                        <li class="">2 GB of storage
+                        </li>
+                        <li class="">Email support
+                        </li>
+                        <li class="">Help center access
+                        </li>
+                    </ul>
+                    <button type="button" class="btn btn-lg btn-block btn-outline-primary w-100 rounded-1">Sign up for
+                        free</button>
+                </div>
+            </div>
+
+
+            <div class="card border   mb-4 rounded text-center">
+                <div class="header">
+                    <h4 class=" m-0">Pro</h4>
+                </div>
+                <div class="p-3 border-top">
+                    <h1 class="dollar mb-3 ">$15 <span>/ mo</span></h1>
+                    <ul class="list-unstyled mt-3 mb-4">
+                        <li class="">20 users included
+                        </li>
+                        <li class="">10 GB of storage
+                        </li>
+                        <li class="">Priority email support
+                        </li>
+                        <li class="">Help center access
+                        </li>
+                    </ul>
+                    <button class="btn btn-lg btn-block btn-outline-primary w-100 rounded-1 btn-primary text-light"
+                        type="button">Get started</button>
+                </div>
+            </div>
+
+
+            <div class="card border  mb-4 rounded text-center">
+                <div class="header">
+                    <h4 class=" m-0">Enterprise
+                    </h4>
+                </div>
+                <div class="p-3 border-top">
+                    <h1 class="dollar mb-3">$29 <span>/ mo</span></h1>
+                    <ul class="list-unstyled  mt-3 mb-4">
+                        <li class="">30 users included
+                        </li>
+                        <li class="">15 GB of storage
+                        </li>
+                        <li class="">Phone and email support
+                        </li>
+                        <li class="">Help center access
+                        </li>
+                    </ul>
+                    <button class="btn btn-lg btn-block btn-outline-primary w-100 rounded-1 btn-primary text-light"
+                        type="button">Contact us</button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="pt-4 my-md-5 pt-md-5 border-top mx-3">
+            <div class="row ">
+                <div class="col-lg-3 col-md-3 col-sm-6 col-6 ">
+                    <img class="mb-2" src="./images/bootstrap-solid.svg" alt="" width="24" height="24">
+                    <p class="d-block mb-3  text-muted">© 2017-2018</p>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-6 col-6">
+                    <h5 class="footer-header">Features</h5>
+                    <ul class="list-unstyled text-small">
+                        <a href="">
+
+                            <li class="quick-links">Cool stuff</li>
+                        </a>
+                        <a href="">
+
+                            <li class="quick-links">Random feature</li>
+                        </a>
+                        <a href="">
+
+                            <li class="quick-links">Team feature</li>
+                        </a>
+                        <a href="">
+
+                            <li class="quick-links">Stuff for developers</li>
+                        </a>
+                        <a href="">
+
+                            <li class="quick-links">Anther one</li>
+                        </a>
+                        <a href="">
+
+                            <li class="quick-links">Last time</li>
+                        </a>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-6 col-6">
+                    <h5 class="footer-header">Resources</h5>
+                    <ul class="list-unstyled text-small">
+                        <a href="">
+
+                            <li class="quick-links">Resource</li>
+                        </a>
+                        <a href="">
+
+                            <li class="quick-links">Resource name</li>
+                        </a>
+                        <a href="">
+
+                            <li class="quick-links">Another resource</li>
+                        </a>
+                        <a href="">
+
+                            <li class="quick-links">Final resource</li>
+                        </a>
+
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-6 col-6 sm-text-center">
+                    <h5 class="footer-header">About</h5>
+                    <ul class="list-unstyled text-small">
+                        <a href="">
+
+                            <li class="quick-links">Team</li>
+                        </a>
+                        <a href="">
+
+                            <li class="quick-links">Locations</li>
+                        </a>
+                        <a href="">
+
+                            <li class="quick-links">Privacy</li>
+                        </a>
+                        <a href="">
+
+                            <li class="quick-links">Terms</li>
+                        </a>
+
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html </html>
